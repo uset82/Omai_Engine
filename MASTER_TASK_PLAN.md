@@ -2,7 +2,7 @@
 
 The first release target is an offline CPU workflow. A user can bring local text, train a small model, stop, resume, evaluate and generate from a verified checkpoint. The core uses Go with GoMLX behind a replaceable compute interface. Flutter Studio follows a verified CLI.
 
-**Publication snapshot** · 4 of 54 tasks have passed checks, independent review and integration. These four cover planning, interface design and research. The engine commands, Studio and optional experiments below describe planned capabilities. They are unavailable in this snapshot.
+**Publication snapshot** · 6 of 54 tasks have passed checks, independent review and integration. These six cover planning, interface design, research and reproducible synthetic fixtures. The engine commands, Studio and optional experiments below describe planned capabilities. They are unavailable in this snapshot.
 
 ## How to contribute
 
@@ -33,7 +33,7 @@ The first release target is an offline CPU workflow. A user can bring local text
 
 ## Phase 0 · Preparation
 
-- [ ] Complete PLN-00, RSH-01, STU-00, SYN-01 and the design portion of CMP-01. Confirm G0 for the transition.
+- [x] Complete PLN-00, RSH-01, STU-00, SYN-01 and the design portion of CMP-01. Confirm G0 for the transition.
 
 CMP-01 Part A is documented. Its single status record stays in Phase 1 until the executable feasibility work is verified. RSH-02, C18 and ADR-018 are optional design work.
 
@@ -55,7 +55,7 @@ Trace the proposed GoMLX module closure. Record source URL, version, license and
 
 - [x] Checks passed
 - [x] Independent review accepted
-- [ ] Integrated
+- [x] Integrated
 
 <a id="t-stu-00"></a>
 
@@ -74,8 +74,8 @@ Describe the desktop flow from import to inference. Map every action to a CLI co
 Generate grammar text, Markov bytes, JSONL and edge cases including invalid UTF-8, mixed line endings, duplicates and empty input. Regenerate twice in isolation and compare all bytes and SHA-256 digests with the published expectations.
 
 - [x] Checks passed
-- [ ] Independent review accepted
-- [ ] Integrated
+- [x] Independent review accepted
+- [x] Integrated
 
 <a id="t-rsh-02"></a>
 
