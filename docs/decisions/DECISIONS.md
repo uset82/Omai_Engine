@@ -18,7 +18,7 @@ The Phase 0 review opened **G0** for eligible Phase 1 work on 2026-12-18. The pu
 
 | ID | Approved scope |
 | --- | --- |
-| D1 | Approve the native MVP scope and proposed five-IDE ownership map. Activation requires GOV-01a integration and verification. |
+| D1 | Approve the native MVP scope and proposed five-IDE ownership map. GOV-01a satisfied the integration and verification requirements for V2. |
 | D2 | Antigravity holds shared stewardship for GOV-01a, GOV-01b and CON-01. |
 | D3 | Open Phase 1 with Go 1.27.5 as the approved Windows toolchain. |
 | D4 | Keep Antigravity, Claude Code, Codex, DeepSeek and WorkBuddy as distinct identities. Under V2, DeepSeek covers reference fixtures, validation, storage, leases, end-to-end tests, offline checks and benchmarks. Exclude every author and substitute from approving their own work. |
@@ -30,9 +30,16 @@ The Phase 0 review opened **G0** for eligible Phase 1 work on 2026-12-18. The pu
 
 Only the repository owner has direct GitHub write access at launch. D7 governs internal integration. Contributors can [submit a pull request](../../CONTRIBUTING.md) from a fork.
 
+## V2 verification · 2026-12-18
+
+The team activated **V2** after independent review and integration of [GOV-01a](../../MASTER_TASK_PLAN.md#t-gov-01a). The integrated ownership map matched the approved proposal. All five maintainer identities resolved to their expected scopes. Verification found no overlapping assignments across 81 ownership checks and confirmed all 86 planned paths across 54 tasks.
+
+This opens [GOV-01b](../../MASTER_TASK_PLAN.md#t-gov-01b) for the shared governance and contract proposals. [CON-01](../../MASTER_TASK_PLAN.md#t-con-01) still requires independent review. A contributor who drafted or revised a proposal must step aside from its approval, including anyone who worked through another IDE.
+
+Contributors can [request a task](../../CONTRIBUTING.md) through a GitHub issue. The maintainer confirms the file scope before work starts. V2 does not change GitHub access or authorize a later transfer of file ownership.
+
 ## Remaining gates
 
-- **V2** requires independent review of GOV-01a, integration and a live check across all five identities. G0 alone does not activate new file ownership.
 - **Phases 1–3** cover foundations, data and models, then training, inference and the CLI. Follow the task gates through G-MVP. GPU runtime approval is separate under D8.
 - **Phase 4** requires the verified native CLI milestone G-MVP and Flutter approval D9 before Studio implementation.
 - **Phase 5** covers separately authorized extensions. W5 opens only the selected extensions. External providers remain optional. D12a covers architecture. Execution requires G-MVP and the applicable D12b–f approvals for dependencies, model files, installation, resources and production scope.
