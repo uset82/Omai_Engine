@@ -128,8 +128,8 @@ Integrate the context checks before introducing Go files. For Go work, check for
 Check that the revised scopes are disjoint, every planned path resolves to its approved owner and active work stays intact. Verify the integrated map before declaring V2 active. Limit the change to the ownership map.
 
 - [x] Checks passed
-- [ ] Independent review accepted
-- [ ] Integrated
+- [x] Independent review accepted
+- [x] Integrated
 
 <a id="t-gov-01b"></a>
 
