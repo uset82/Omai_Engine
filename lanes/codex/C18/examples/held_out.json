@@ -1,0 +1,13 @@
+{
+  "schema_version": "adapter_eval.v1",
+  "run_id": "run_4",
+  "adapter_id": "adp_fixture",
+  "manifest_sha256": "fa667fddca2a9bd59311a8b5eb3d62d4696988558620d831f55a91d5fc91586b",
+  "environment_sha256": "5ef5161fbdbf80a1d3d67c509eca58b9d21b52c795861af668ef41de790c67b8",
+  "provider": "peft",
+  "split": "test",
+  "split_sha256": "3886810d3c625fcc4f7c23cb9a3e978b2d51ce257dc4c08ca0361364c3a17ac7",
+  "supervised_tokens": 32,
+  "sum_nats": 28,
+  "cross_entropy_nats": 0.875
+}

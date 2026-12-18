@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "bytes": 25,
+      "path": "bom.txt",
+      "sha256": "05417043c80c9aa7fe1ffe6a007760cdb4d0305a33ef9a637041a6ef2f8b35b2"
+    },
+    {
+      "bytes": 20,
+      "path": "crlf.txt",
+      "sha256": "c8dba68945249de9b4faed72b89e041e3df77ffff885122599e6c2f7c65a68b2"
+    },
+    {
+      "bytes": 25666,
+      "path": "docs.jsonl",
+      "sha256": "38443f2b7c1be98cfed11a660fd5ba739d9f1c9e3fed131f80707a3704e410ec"
+    },
+    {
+      "bytes": 28,
+      "path": "duplicates.txt",
+      "sha256": "9b5a10f6eed5d336388eae1084bccdc408af81739f6c8abe6290b1cdea6d4152"
+    },
+    {
+      "bytes": 0,
+      "path": "empty.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 13,
+      "path": "empty_lines.txt",
+      "sha256": "186930b8015fc2c4699388450350fb8eed86e45c621048808d81f2dc5da59650"
+    },
+    {
+      "bytes": 199975,
+      "path": "grammar_small.txt",
+      "sha256": "c5d24fbf0cd664a82e635e9ca1736f45f946da3afecdd059236965e4930d5d39"
+    },
+    {
+      "bytes": 22,
+      "path": "invalid_utf8.bin",
+      "sha256": "c992e8a69dd9dc07fd46e1233d98d37e72843a6b417ef0904849237fbd9bc34c"
+    },
+    {
+      "bytes": 32769,
+      "path": "markov_bytes.txt",
+      "sha256": "367ef58cbafc9fa384240aae18e2e8a04e5187a8c03fcfc775b0c6e74f041b86"
+    },
+    {
+      "bytes": 115,
+      "path": "missing_field.jsonl",
+      "sha256": "7c1d551a3a0eb74b2b9f003c60987e35027d2e6e91752431887ce7f430af91dc"
+    },
+    {
+      "bytes": 39,
+      "path": "spaces.txt",
+      "sha256": "c6258a87c76a89396a43d76c94865e570ba24d6ca432f03a5de9e0837a130557"
+    }
+  ],
+  "generator": "gen/make_corpora.py",
+  "generator_version": "make_corpora.v1",
+  "schema_version": "synthetic_corpus_manifest.v1",
+  "seed": "0x4F4D414953594E01",
+  "total_bytes": 258672
+}

@@ -1,0 +1,6 @@
+# Keep every synthetic fixture byte-for-byte identical across checkouts.
+* -text
+
+# These fixtures deliberately contain whitespace that Git would flag as errors.
+spaces.txt -whitespace
+crlf.txt -whitespace
