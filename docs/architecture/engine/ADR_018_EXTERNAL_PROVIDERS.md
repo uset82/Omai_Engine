@@ -18,7 +18,11 @@ Keep the Go/GoMLX engine and its [native formats](CONTRACTS_V1_PROPOSAL.md) inde
 | Embedded Python or a permanent service | Potential process reuse | Introduces process-wide state or a network lifecycle into the local workflow. Defer until measurements justify the added complexity. |
 | Native reimplementation of each provider | More control over runtime and formats | Needs separate design and numerical parity evidence for every supported architecture. |
 
-If the selected environment is missing or incompatible, return the typed error. Switching to a different provider requires a separate authorized selection. Native commands never search for Python or initialize a worker.
+### Selection and withdrawal
+
+Training requires an explicit choice of `peft` or `unsloth`. Evaluation and generation use the provider recorded in the adapter manifest. The host checks the qualified build, environment digest and model inventory before loading the adapter. If the binding is unavailable, the [proposed CLI](../../../lanes/antigravity/X-09/CLI_EXTENSION_PROPOSAL.md) returns `provider_unavailable`. It never retries with a different provider. Native commands never search for Python or initialize a worker.
+
+A security advisory, a licensing decision, an environment change or a failed reproduction can invalidate a qualification. The host removes the affected binding and leaves the adapter, its provenance and its notices intact. Re-enabling the build requires fresh qualification.
 
 ## Trust boundary
 
@@ -46,9 +50,17 @@ The [compatibility review](../../research/unsloth/RSH_02_COMPATIBILITY.md), [C18
 
 A standalone pilot additionally requires G0, accepted G-MVP, G-EXP-0, independent C18 approval and D12b–e. Together these prerequisites lead to G-EXP-1. D12f applies to the production route. Skipping the provider track cannot affect native completion.
 
+### Open inventory requirement
+
+The [model inventory](../../research/unsloth/SOURCES.md) still lacks SHA-256 digests of the contents of `tokenizer.json`, `vocab.json` and `merges.txt` for the proposed Qwen revision. The repository's Git object IDs cannot establish those digests. D12c stays open until the inventory is complete. Retrieving any missing files requires separate authorization.
+
 ## Proposed bounded pilot
 
+The [compatibility review](../../research/unsloth/RSH_02_COMPATIBILITY.md) recommends evaluating Transformers and PEFT (F1) first if a pilot is approved. An Unsloth comparison (U1) requires its own approval. A matched PEFT control (F0) would use the same PyTorch and Transformers versions as U1 to separate provider effects from dependency changes. Both U1 and F0 require review of the older dependencies before use.
+
 [X-08](../../../MASTER_TASK_PLAN.md#t-x-08) tests one explicitly authorized environment at a time. The candidate is Qwen2.5-0.5B-Instruct with a frozen FP16 runtime base and LoRA rank 8, alpha 16 on `q_proj` and `v_proj`. Verify the stored source dtype separately and require a reviewed conversion if needed. Use a maximum sequence length of 128, batch 1, learning rate 0.0002 and seed 42. Stop at the first of 20 updates or 600 seconds. No listed candidate or estimate is a validated configuration.
+
+Before launching a worker, verify the approved package inventory and licenses, keep the system Python installation unchanged and resolve all model inputs locally with remote code disabled. Require an observed blocked connection attempt under the same operating system restrictions as the worker. If the control cannot demonstrate enforcement, stop before training.
 
 Use only the [synthetic fixture recipe](../../research/unsloth/PILOT_FIXTURE_SPEC.md). Deduplicate normalized instructions before assigning 64 training, 16 validation and 16 test examples. Freeze ordered file and token-stream digests separately under `fixed_fixture.v1` and `pilot_fixture.v2`. Fit only on training inputs. Verify the template and prefix without truncation, apply a single causal shift and score only label tokens and one EOS. Divide the sum of negative log likelihoods by the total count of supervised tokens. Keep test bytes unavailable until the candidate is frozen and reloaded.
 
