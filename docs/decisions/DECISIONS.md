@@ -37,4 +37,23 @@ Only the repository owner has direct GitHub write access at launch. D7 governs i
 - **Phase 4** requires the verified native CLI milestone G-MVP and Flutter approval D9 before Studio implementation.
 - **Phase 5** covers separately authorized extensions. W5 opens only the selected extensions. External providers remain optional. D12a covers architecture. Execution requires G-MVP and the applicable D12b–f approvals for dependencies, model files, installation, resources and production scope.
 
-The architecture proposals beyond ADR-005 remain subject to their own review and decision records.
+## Proposed architecture (ADR-006 to ADR-017)
+
+The following architecture records were added in GOV-01b in `Proposed` state and await owner approval:
+
+| Record | Proposed decision |
+| --- | --- |
+| ADR-006 | Five-contributor lane allocation with package-granular ownership, single shared steward, and independent review rules (D4). |
+| ADR-007 | Model-program compute boundary (`TrainStep`, `EvalLoss`, `NextTokenLogits`, host tensor import/export) with host-side determinism in Go. |
+| ADR-008 | Exact GoMLX CPU pins (`gomlx v0.28.11`, `compute v0.1.9`, pure-Go `go` backend), no fork, and separate ADR/parity gate for experimental CUDA. |
+| ADR-009 | Include `bigram_lm` baseline architecture alongside the causal transformer for analytic conditional-entropy end-to-end verification. |
+| ADR-010 | Engine-owned non-executable persistence formats (`omai_safetensors.v1` float32, JSON manifests with SHA-256, raw little-endian token shards, atomic directory publish). |
+| ADR-011 | Deterministic byte-level BPE (`unicode_class_split.v1`, `lowest_pair_ids.v1`, train-split-only fitting, literal special tokens encoded as bytes). |
+| ADR-012 | Machine-local single-owner resource leases (`resource_lease.v1`) for `gpu0` and `cpu-bench` with liveness-based staleness and no nested acquisition. |
+| ADR-013 | Independent PyTorch CPU reference fixtures (`REF-01`, `REF-02`) with committed generators and float64 central finite differences; Go tests need no Python at runtime. |
+| ADR-014 | Go 1.27.5 (`CGO_ENABLED=0`), standard library outside `internal/compute/gomlx/**`, single dependency writer for `go.mod`/`go.sum`, Python for fixtures only, Flutter deferred to Phase 4. |
+| ADR-015 | Phase-aware context guard (`OPEN_PHASE` in `VRF-01`) keeping Go and Flutter boundaries machine-checked against recorded decisions. |
+| ADR-016 | Exact-SHA `--no-ff` integration in dependency order, full post-merge verification, and `git revert -m 1` rollback on failure. |
+| ADR-017 | Windows 11 native first, external default data root (`%USERPROFILE%\OmAI`), and amended D5 Go module path `github.com/uset82/Omai_Engine`. |
+
+The architecture proposals beyond ADR-005 remain in Proposed state and subject to independent review and owner approval.
