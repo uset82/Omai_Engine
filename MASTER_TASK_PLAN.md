@@ -151,7 +151,7 @@ Bring project rules, decision records and contract guidance into agreement with 
 
 Resolve C0–C16 one by one. Record approval or a documented architectural deferral, identify the interfaces required by the next tasks and resolve incompatible changes before implementation. Finish this review before FND-01.
 
-- [ ] Checks passed
+- [x] Checks passed
 - [ ] Independent review accepted
 - [ ] Integrated
 
