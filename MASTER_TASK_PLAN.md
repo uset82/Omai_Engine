@@ -139,8 +139,8 @@ Check that the revised scopes are disjoint, every planned path resolves to its a
 
 Bring project rules, decision records and contract guidance into agreement with V2. Verify links, shared scope and context checks against the integrated tree. Preserve deferred decisions explicitly.
 
-- [ ] Checks passed
-- [ ] Independent review accepted
+- [x] Checks passed
+- [x] Independent review accepted
 - [ ] Integrated
 
 <a id="t-con-01"></a>
