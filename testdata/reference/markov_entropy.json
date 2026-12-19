@@ -1,0 +1,47 @@
+{
+  "alphabet": [
+    "a",
+    "b"
+  ],
+  "analytic_conditional_entropy_bits": 0.5533064273553082,
+  "analytic_conditional_entropy_nats": 0.38352279010702806,
+  "chain_symbols": 32768,
+  "empirical_conditional_entropy_bits": 0.5606235902598007,
+  "empirical_conditional_entropy_nats": 0.3885946609439748,
+  "record_terminator": "0x0a",
+  "row_totals": [
+    21739,
+    11028
+  ],
+  "rows_current_columns_next": true,
+  "schema_version": "omai.reference.markov_entropy.v1",
+  "source": "testdata/synthetic/markov_bytes.txt",
+  "source_bytes": 32769,
+  "source_sha256": "367ef58cbafc9fa384240aae18e2e8a04e5187a8c03fcfc775b0c6e74f041b86",
+  "stationary_distribution": [
+    0.6666666666666666,
+    0.3333333333333333
+  ],
+  "task": "REF-01",
+  "terminator_excluded": true,
+  "transition_counts": [
+    [
+      19511,
+      2228
+    ],
+    [
+      2227,
+      8801
+    ]
+  ],
+  "transition_probabilities": [
+    [
+      0.8975113850683104,
+      0.10248861493168959
+    ],
+    [
+      0.2019405150525934,
+      0.7980594849474066
+    ]
+  ]
+}
