@@ -110,7 +110,7 @@ Define versioned frames, plans, fixtures, adapter manifests and evaluation recor
 Review the research and C18 together. Document process isolation, data consent, artifact ownership, rollback, provider qualification and required decisions. Record the architecture outcome separately from permission to run a pilot.
 
 - [x] Checks passed
-- [ ] Independent review accepted
+- [x] Independent review accepted
 - [ ] Integrated
 
 ## Phase 1 · Contracts and foundations
